@@ -1,0 +1,267 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+
+    background:
+    linear-gradient(
+    135deg,
+    #07111f,
+    #0f172a,
+    #111827
+    );
+
+    color:white;
+    min-height:100vh;
+}
+
+/* LAYOUT */
+.page-container{
+    display:flex;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:280px;
+    min-height:100vh;
+
+    background:rgba(255,255,255,.04);
+
+    backdrop-filter:blur(15px);
+
+    border-right:1px solid rgba(255,255,255,.06);
+
+    padding:30px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.logo{
+    color:#60a5fa;
+    font-size:1.6rem;
+    font-weight:700;
+}
+
+.logo i{
+    margin-right:10px;
+}
+
+/* MENU */
+.menu{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:#cbd5e1;
+
+    padding:15px 18px;
+
+    border-radius:14px;
+
+    transition:.3s;
+}
+
+.menu a i{
+    margin-right:10px;
+}
+
+.menu a:hover,
+.menu .active{
+
+    background:
+    linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+    );
+
+    color:white;
+}
+
+/* LOGOUT */
+.logout-btn{
+    text-decoration:none;
+    color:#f87171;
+
+    padding:14px;
+    border-radius:14px;
+
+    transition:.3s;
+}
+
+.logout-btn:hover{
+    background:rgba(248,113,113,.1);
+}
+
+/* MAIN */
+.main-content{
+    flex:1;
+    padding:40px;
+}
+
+/* TOPBAR */
+.topbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.topbar h1{
+    font-size:2.3rem;
+    font-weight:700;
+}
+
+.topbar p{
+    color:#94a3b8;
+}
+
+/* BOTON */
+.btn-add{
+
+    text-decoration:none;
+
+    background:
+    linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+    );
+
+    color:white;
+
+    padding:14px 24px;
+
+    border-radius:14px;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn-add:hover{
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(37,99,235,.4);
+
+    color:white;
+}
+
+/* GLASS CARD */
+.glass-card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.06);
+
+    border-radius:24px;
+
+    padding:25px;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.25);
+}
+
+/* TABLA */
+.custom-table{
+    color:white;
+    margin:0;
+}
+
+.custom-table thead{
+
+    background:rgba(255,255,255,.05);
+
+    color:#60a5fa;
+}
+
+.custom-table th{
+
+    border:none;
+
+    padding:18px;
+}
+
+.custom-table td{
+
+    border-color:rgba(255,255,255,.06);
+
+    padding:18px;
+
+    vertical-align:middle;
+}
+
+/* HOVER */
+.custom-table tbody tr{
+    transition:.3s;
+}
+
+.custom-table tbody tr:hover{
+
+    background:rgba(255,255,255,.04);
+}
+
+/* BADGES */
+.badge-income{
+
+    background:rgba(34,197,94,.15);
+
+    color:#4ade80;
+
+    padding:10px 16px;
+
+    border-radius:30px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+}
+
+.badge-expense{
+
+    background:rgba(239,68,68,.15);
+
+    color:#f87171;
+
+    padding:10px 16px;
+
+    border-radius:30px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+}
+
+.badge-income i,
+.badge-expense i{
+    margin-right:8px;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+
+    .sidebar{
+        display:none;
+    }
+
+    .main-content{
+        padding:20px;
+    }
+
+    .topbar{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+}

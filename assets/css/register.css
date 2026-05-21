@@ -1,0 +1,312 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Segoe UI',sans-serif;
+
+    background:
+    linear-gradient(
+    135deg,
+    #07111f,
+    #0f172a,
+    #111827
+    );
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+}
+
+/* WRAPPER */
+.register-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-height:100vh;
+
+    padding:30px;
+}
+
+/* CARD */
+.register-card{
+
+    width:100%;
+
+    max-width:1200px;
+
+    min-height:700px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,.06);
+
+    box-shadow:0 10px 40px rgba(0,0,0,.4);
+}
+
+/* FORM */
+.register-form{
+
+    padding:60px;
+
+    color:white;
+}
+
+/* BRAND */
+.brand{
+
+    font-size:2.5rem;
+
+    font-weight:700;
+
+    color:#60a5fa;
+}
+
+.subtitle{
+
+    color:#cbd5e1;
+
+    margin-top:15px;
+
+    line-height:1.7;
+}
+
+/* ICON */
+.icon-box{
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:22px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #2563eb,
+    #60a5fa
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:2rem;
+
+    margin-bottom:25px;
+}
+
+/* LABEL */
+.form-label{
+
+    color:#e2e8f0;
+
+    margin-bottom:10px;
+
+    font-weight:600;
+}
+
+/* INPUT */
+.form-control{
+
+    height:58px;
+
+    border-radius:16px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:white;
+
+    padding-left:18px;
+}
+
+.form-control:focus{
+
+    background:rgba(255,255,255,.08);
+
+    border-color:#60a5fa;
+
+    color:white;
+
+    box-shadow:0 0 15px rgba(96,165,250,.3);
+}
+
+.form-control::placeholder{
+    color:#94a3b8;
+}
+
+/* BOTON */
+.btn-register{
+
+    height:58px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+    );
+
+    color:white;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.btn-register:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 20px rgba(37,99,235,.4);
+}
+
+/* LOGIN */
+.login-link{
+
+    color:#cbd5e1;
+}
+
+.login-link a{
+
+    color:#60a5fa;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+.login-link a:hover{
+    color:#93c5fd;
+}
+
+/* SIDE */
+.register-side{
+
+    position:relative;
+
+    background-image:url('../img/finance-bg.jpg');
+
+    background-size:cover;
+
+    background-position:center;
+}
+
+/* OVERLAY */
+.overlay{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background:
+    linear-gradient(
+    135deg,
+    rgba(15,23,42,.85),
+    rgba(37,99,235,.7)
+    );
+}
+
+/* CONTENT */
+.side-content{
+
+    position:relative;
+
+    z-index:2;
+
+    height:100%;
+
+    padding:70px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    color:white;
+}
+
+.side-title{
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+}
+
+.side-text{
+
+    font-size:1.1rem;
+
+    color:rgba(255,255,255,.85);
+
+    line-height:1.8;
+}
+
+/* FEATURES */
+.features{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+.feature-item{
+
+    display:flex;
+
+    align-items:center;
+
+    font-size:1rem;
+
+    font-weight:500;
+}
+
+.feature-item i{
+
+    color:#4ade80;
+
+    margin-right:12px;
+
+    font-size:1.2rem;
+}
+
+/* RESPONSIVE */
+@media(max-width:992px){
+
+    .register-form{
+        padding:35px;
+    }
+
+}
