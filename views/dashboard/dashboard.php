@@ -257,9 +257,105 @@ include("../../controllers/ia_financiera.php");
 
         </div>
 
+        <hr class="my-4">
+
+            <h4 class="mb-3">
+
+                <i class="bi bi-chat-dots-fill"></i>
+                Pregúntale a la IA
+
+            </h4>
+
+            <form id="formIA">
+
+                <div class="row g-3">
+
+                    <div class="col-md-10">
+
+                        <input type="text"
+                            id="preguntaIA"
+                            class="form-control ai-input"
+                            placeholder="Ejemplo: ¿Cómo puedo ahorrar dinero?"
+                            required>
+
+                    </div>
+
+                        <div class="col-md-3 col-lg-2">
+
+                            <button type="submit"
+                                    class="btn-ai">
+
+                                <i class="bi bi-send-fill"></i>
+
+                                <span>
+                                    Preguntar
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                </div>
+
+            </form>
+
+            <!-- RESPUESTA -->
+            <div class="ai-chat-response mt-4"
+                id="respuestaIA">
+
+                Esperando pregunta...
+
+            </div>
+
+
     </main>
 
 </div>
+    <script>
 
+    const formIA =
+    document.getElementById('formIA');
+
+    formIA.addEventListener('submit', async(e)=>{
+
+        e.preventDefault();
+
+        const pregunta =
+        document.getElementById('preguntaIA').value;
+
+        const respuestaDiv =
+        document.getElementById('respuestaIA');
+
+        respuestaDiv.innerHTML =
+        "Pensando...";
+
+        // FORM DATA
+        const formData = new FormData();
+
+        formData.append('pregunta', pregunta);
+
+        // FETCH
+        const response = await fetch(
+
+            '../../controllers/chat_ia.php',
+
+            {
+
+                method:'POST',
+
+                body:formData
+
+            }
+
+        );
+
+        const data = await response.json();
+
+        respuestaDiv.innerHTML =
+        data.respuesta;
+
+    });
+
+    </script>
 </body>
 </html>
